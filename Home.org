@@ -1,0 +1,16 @@
+#+BEGIN_EXAMPLE
+$setup:
+    @message:str;
+;
+
+$main:
+    >message: <"greeting.txt":; ;
+    >console: message;
+;
+#+END_EXAMPLE
+
+#+BEGIN_EXAMPLE
+Welcome to the Synulb Wiki!
+#+END_EXAMPLE
+
+
