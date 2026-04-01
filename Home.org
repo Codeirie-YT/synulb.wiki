@@ -4,7 +4,7 @@ $setup:
 ;
 
 $main:
-    >message: <"greeting.txt":; ;
+    <message: "greeting.txt";
     >console: message;
 ;
 #+END_EXAMPLE
