@@ -10,7 +10,13 @@ $main:
 #+END_EXAMPLE
 
 #+BEGIN_EXAMPLE
-Welcome to the Synulb Wiki!
+SYNULB VERSION ALPHA 0.1.8_A -- githubOS -- 2025-07-28 20:54:40.195143
+>> File sucessfully read. Compiling...
+
+Compiling finished in 0.4139 ms
+> Executing...
+
+Welcome to the synulb wiki!
 #+END_EXAMPLE
 
 
